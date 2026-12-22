@@ -38,8 +38,8 @@ Talks
 
 Teaching
 ======
-* Teaching experience: None recorded in the memory.
+* Teaching experience: Not listed in the provided information.
 
 Service and leadership
 ======
-* Service and leadership: None recorded in the memory.
+* Service and leadership: Not listed in the provided information.
