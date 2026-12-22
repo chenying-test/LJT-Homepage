@@ -38,8 +38,8 @@ Talks
 
 Teaching
 ======
-* Currently signed in to 43 different slack teams
+* Teaching experience: None recorded in the memory.
 
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* Service and leadership: None recorded in the memory.
